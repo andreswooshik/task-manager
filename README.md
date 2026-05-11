@@ -85,9 +85,5 @@ flutter test --update-goldens
 
 ---
 
-## 📈 Code Quality & Documentation
 
-Further details about test coverage bounds, improvement tracking, and edge-cases are documented locally:
-* `COMPREHENSIVE_IMPROVEMENTS_SUMMARY.md` 
-* `DETAILED_IMPROVEMENTS_BREAKDOWN.md`
-* `CHANGELOG_CODE_CHANGES.md`
+
